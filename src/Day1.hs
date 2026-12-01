@@ -48,7 +48,6 @@ runTask1 :: IO Int
 runTask1 = task1 <$> readFile "src/inputs/Day1Input.txt"
 -- runTask1 = runDay 1 task1
 
-
 -- >>> task1 egInput
 -- 186276
 
