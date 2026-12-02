@@ -1,4 +1,5 @@
 {-# language MultilineStrings, TypeApplications #-}
+{-# OPTIONS_GHC -Wno-x-partial -Wno-unrecognised-warning-flags #-}
 module Day1 where
 
 import Data.List (sort, group, sortOn)

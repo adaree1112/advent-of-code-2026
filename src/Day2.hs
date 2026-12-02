@@ -1,4 +1,5 @@
 {-# language MultilineStrings #-}
+{-# OPTIONS_GHC -Wno-x-partial -Wno-unrecognised-warning-flags #-}
 module Day2 where
 
 import AoCPrelude
