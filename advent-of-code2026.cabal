@@ -14,7 +14,8 @@ library
     import:           warnings
     exposed-modules:  AoCPrelude,
                       DayTemplate,
-                      Day1
+                      Day1,
+                      Day2
     -- other-modules:
     -- other-extensions:
     build-depends:    base,
