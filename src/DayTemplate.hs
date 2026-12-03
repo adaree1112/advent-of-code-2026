@@ -17,6 +17,9 @@ egInput = """
 ------------
 -- Task 1 --
 ------------
+-- :l DayN
+-- runTask1
+-- runTask2
 
 runTask1 :: IO Int
 runTask1 = runDay (error "add day number") task1
